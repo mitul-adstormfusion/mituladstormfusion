@@ -1,9 +1,11 @@
 ---
 name: youtube-channel-manager
-description: Build and operate a fully automated YouTube channel system that uses AI agents to create, optimize, and publish videos daily with minimal human effort.
+description: A fully automated YouTube channel management system that creates, optimizes, and publishes content daily using AI agents with no coding required.
 ---
 
 # YouTube Channel Manager (No-Code, AI-Agent Driven)
+
+A fully automated YouTube channel management system that creates, optimizes, and publishes content daily using AI agents. **No coding required** - just configure and let AI agents handle your YouTube channel 24/7.
 
 Use this skill when the user wants to run a YouTube channel with an automated workflow that can generate ideas, scripts, assets, metadata, scheduling, and performance optimization on a daily cadence.
 
